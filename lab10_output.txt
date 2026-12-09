@@ -1,0 +1,4 @@
+1. chain intact | replay of all records: True
+2. someone edits one decision -> broken at record 2
+3. they also recompute its hash -> broken at record 3
+4. they rewrite the rest of the chain -> chain intact

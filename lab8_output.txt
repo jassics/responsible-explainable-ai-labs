@@ -1,0 +1,14 @@
+A. Logistic model. Share of test decisions the copy reproduces
+   2 queries with exact score and contributions : 100.00%
+    20 queries, everything rounded to 1 decimal : 98.75%
+   200 queries, everything rounded to 1 decimal : 97.71%
+     20 queries, yes/no answers only            : 87.91%
+    200 queries, yes/no answers only            : 95.36%
+   2000 queries, yes/no answers only            : 98.99%
+
+B. Boosted-tree model, copied with another boosted-tree model
+   queries   yes/no only   with probability
+      100       84.33%        90.95%
+      500       89.70%        90.71%
+     2000       91.54%        92.66%
+    10000       94.12%        93.92%

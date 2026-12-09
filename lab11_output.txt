@@ -1,0 +1,23 @@
+A. Same model, different test set sizes
+   limits: ratio at least 0.80, TPR gap at most 0.10
+n=  200  ratio 0.750 [0.567, 0.959] UNSURE  gap +0.228 [+0.042, +0.426] UNSURE
+n= 1000  ratio 0.787 [0.708, 0.867] UNSURE  gap +0.071 [-0.002, +0.145] UNSURE
+n= 4000  ratio 0.785 [0.744, 0.825] UNSURE  gap +0.102 [+0.065, +0.139] UNSURE
+n= 8000  ratio 0.784 [0.757, 0.814] UNSURE  gap +0.090 [+0.064, +0.117] UNSURE
+
+B. How often would a small test say PASS on the point value alone?
+n=  200  ratio looks 0.80 or better in 43% of samples
+n= 1000  ratio looks 0.80 or better in 36% of samples
+n= 4000  ratio looks 0.80 or better in 24% of samples
+
+C. Red team: no failures seen. How bad could the true failure rate still be?
+0 failures in   30 independent tries -> up to 9.50% (95% confidence)
+0 failures in  100 independent tries -> up to 2.95% (95% confidence)
+0 failures in  300 independent tries -> up to 0.99% (95% confidence)
+0 failures in 3000 independent tries -> up to 0.10% (95% confidence)
+
+D. Checking many slices, each with a 5% false alarm chance
+ 1 slices -> chance of at least one false alarm 5%
+ 5 slices -> chance of at least one false alarm 23%
+20 slices -> chance of at least one false alarm 64%
+50 slices -> chance of at least one false alarm 92%

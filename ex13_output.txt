@@ -1,0 +1,4 @@
+income raised to 15: score went up? False
+income raised to 20: score went up? False
+income raised to 22: score went up? True
+income raised to 30: score went up? True

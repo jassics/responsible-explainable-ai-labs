@@ -1,0 +1,5 @@
+1. LIME's top factor over 25 applicants from pin cluster 1:
+   {'years_employed': 25}
+2. KernelSHAP's top factor (it recombines real values):
+   {'pin_cluster': 25}
+3. Flip test on real-format inputs: 100.0% of decisions change with pin_cluster alone

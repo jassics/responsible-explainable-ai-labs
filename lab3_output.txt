@@ -1,0 +1,15 @@
+A. Re-identification risk after names are removed
+PIN + full birth date + gender     unique rows:  99.5%   rows in groups under 5: 100.0%
+PIN + birth year + gender          unique rows:  10.8%   rows in groups under 5:  80.6%
+area + 5-year band + gender        unique rows:   0.0%   rows in groups under 5:   0.0%
+
+B. Noisy count, true value = 40 (1000 releases each)
+epsilon  0.1: typical error  7.00
+epsilon  0.5: typical error  1.43
+epsilon  1.0: typical error  0.67
+epsilon  5.0: typical error  0.14
+averaging 100 repeat answers at epsilon 1: typical error 0.10
+
+C. Membership inference by confidence (0.50 = coin toss)
+overfitted forest: train acc 1.000  test acc 0.702  attack AUC 0.832
+restrained forest: train acc 0.716  test acc 0.714  attack AUC 0.507

@@ -1,0 +1,9 @@
+8000 applications
+band        to human  of A    of B    error in auto-decided
+0.50+/-0.00     0.0%   0.0%   0.0%    27.5%
+0.50+/-0.05    12.0%  10.9%  14.7%    24.8%
+0.50+/-0.10    24.4%  22.6%  28.7%    22.1%
+0.50+/-0.20    48.2%  44.9%  55.8%    16.6%
+0.50+/-0.30    73.0%  69.2%  81.7%    10.1%
+group A: average score 0.65, really repaid 0.67
+group B: average score 0.52, really repaid 0.57

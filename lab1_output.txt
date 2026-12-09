@@ -1,0 +1,43 @@
+
+== all features (truth = label)
+A n=5552 approval=0.754 tpr=0.864 fpr=0.532 precision=0.766
+B n=2448 approval=0.543 tpr=0.722 fpr=0.382 precision=0.628
+approval ratio B/A = 0.720
+equal opportunity gap (TPR A-B) = 0.141
+
+== all features (truth = repaid_true)
+A n=5552 approval=0.754 tpr=0.864 fpr=0.532 precision=0.766
+B n=2448 approval=0.543 tpr=0.721 fpr=0.307 precision=0.756
+approval ratio B/A = 0.720
+equal opportunity gap (TPR A-B) = 0.142
+
+== pin_cluster removed (truth = label)
+A n=5552 approval=0.729 tpr=0.845 fpr=0.495 precision=0.775
+B n=2448 approval=0.591 tpr=0.766 fpr=0.435 precision=0.612
+approval ratio B/A = 0.811
+equal opportunity gap (TPR A-B) = 0.079
+
+== pin_cluster removed (truth = repaid_true)
+A n=5552 approval=0.729 tpr=0.845 fpr=0.495 precision=0.775
+B n=2448 approval=0.591 tpr=0.767 fpr=0.358 precision=0.739
+approval ratio B/A = 0.811
+equal opportunity gap (TPR A-B) = 0.078
+
+Counterfactual: decisions changed by flipping pin_cluster = 8.54%
+Refusals that become approvals when pin_cluster is flipped = 10.0%
+
+Base rates
+A recorded=0.666 true=0.666
+B recorded=0.477 true=0.570
+
+== all features, trained on TRUE outcomes (truth = repaid_true)
+A n=5552 approval=0.758 tpr=0.869 fpr=0.535 precision=0.766
+B n=2448 approval=0.626 tpr=0.801 fpr=0.394 precision=0.728
+approval ratio B/A = 0.826
+equal opportunity gap (TPR A-B) = 0.068
+
+== pin_cluster removed, trained on TRUE outcomes (truth = repaid_true)
+A n=5552 approval=0.756 tpr=0.866 fpr=0.536 precision=0.765
+B n=2448 approval=0.624 tpr=0.801 fpr=0.391 precision=0.730
+approval ratio B/A = 0.825
+equal opportunity gap (TPR A-B) = 0.065

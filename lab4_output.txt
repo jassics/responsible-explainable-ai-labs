@@ -1,0 +1,7 @@
+case             truth  overlap  gate
+faithful         True      1.00  PASS
+paraphrase       True      0.29  BLOCK   <-- gate is wrong
+wrong number     False     1.00  BLOCK
+invented policy  False     0.17  BLOCK
+negation         False     0.80  PASS   <-- gate is wrong
+swapped number   False     1.00  BLOCK

@@ -1,0 +1,7 @@
+scenario             PSI income PSI score  approval AUC (late)
+normal month              0.002     0.001     69.4%      0.766
+   approved A 75.9%, B 54.2%; approved who did not repay 23.8%
+incomes fall 15%          0.288     0.089     58.5%      0.768
+   approved A 65.1%, B 43.0%; approved who did not repay 20.4%
+behaviour changes         0.002     0.001     69.4%      0.703
+   approved A 75.9%, B 54.2%; approved who did not repay 39.2%

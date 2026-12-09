@@ -1,0 +1,44 @@
+applicant: {'income_k': 13.2, 'bureau_score': 761.1, 'existing_emi_k': 0.0, 'years_employed': 3.4, 'pin_cluster': 1.0}
+approval probability: 0.499
+
+SHAP (log-odds units), base = 0.547
+  income_k         -1.251
+  bureau_score     +0.589
+  existing_emi_k   +0.584
+  pin_cluster      -0.273
+  years_employed   -0.197
+  base + sum = -0.002, model log-odds = -0.002
+
+LIME over 20 seeds, num_samples=500
+  income_k         mean=+0.1326 std=0.0047 min=+0.1255 max=+0.1439
+  bureau_score     mean=+0.1579 std=0.0044 min=+0.1509 max=+0.1680
+  existing_emi_k   mean=-0.0860 std=0.0054 min=-0.0996 max=-0.0793
+  years_employed   mean=+0.0421 std=0.0038 min=+0.0349 max=+0.0493
+  pin_cluster      mean=-0.0653 std=0.0100 min=-0.0820 max=-0.0502
+  top feature across seeds: {'bureau_score': 20}
+
+LIME over 20 seeds, num_samples=5000
+  income_k         mean=+0.1353 std=0.0018 min=+0.1320 max=+0.1382
+  bureau_score     mean=+0.1609 std=0.0016 min=+0.1583 max=+0.1631
+  existing_emi_k   mean=-0.0886 std=0.0016 min=-0.0914 max=-0.0849
+  years_employed   mean=+0.0425 std=0.0017 min=+0.0380 max=+0.0455
+  pin_cluster      mean=-0.0685 std=0.0028 min=-0.0728 max=-0.0622
+  top feature across seeds: {'bureau_score': 20}
+
+With a near-duplicate income column:
+  income_k           -0.599
+  bureau_score       +0.607
+  existing_emi_k     +0.539
+  years_employed     -0.164
+  pin_cluster        -0.248
+  declared_income_k  -0.458
+
+Single-feature counterfactuals
+  income_k: 13.2 -> 21.7 (p=0.539)
+  bureau_score: 761.1 -> 762.1 (p=0.571)
+  existing_emi_k: no flip before reaching zero
+
+Does it hold? Lowest value from which approval stays (130 steps checked)
+  income_k: stays approved from 23.7; refused again at 3 higher values
+  bureau_score: stays approved from 762.1; refused again at 0 higher values
+  pin_cluster flipped -> p=0.644

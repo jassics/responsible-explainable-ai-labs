@@ -1,0 +1,20 @@
+1. First look at the pack
+manifest signature: ok
+  C01  AI system inventory                  PASS
+  C06  Performance validation               PASS
+  C07  Fairness testing                     UNSURE
+  C10  Adversarial and security testing     STALE (130 days, limit 90)
+  C12  Human oversight, override and stop   MISSING
+  C14  Decision and event logging           PASS
+
+2. After a quiet edit
+manifest signature: ok
+  C01  AI system inventory                  PASS
+  C06  Performance validation               PASS
+  C07  Fairness testing                     CHANGED after sealing
+  C10  Adversarial and security testing     STALE (130 days, limit 90)
+  C12  Human oversight, override and stop   MISSING
+  C14  Decision and event logging           PASS
+
+3. After editing the manifest too
+manifest signature: BROKEN. Trust no result in this pack.

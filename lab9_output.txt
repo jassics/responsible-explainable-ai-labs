@@ -1,0 +1,8 @@
+logistic regression      AUC 0.773  accuracy 0.717
+{'income_k': 0.0409, 'bureau_score': 0.0159, 'existing_emi_k': -0.08, 'years_employed': 0.092, 'pin_cluster': -0.3439} -12.478
+decision tree depth 3    AUC 0.711  accuracy 0.684
+boosted trees            AUC 0.764  accuracy 0.712
+surrogate tree fidelity to boosted model: 0.851
+logistic without PIN     AUC 0.770  accuracy 0.714
+  approval ratio B/A 0.784  TPR gap 0.090
+  Lab 2 applicant now scores 0.573
