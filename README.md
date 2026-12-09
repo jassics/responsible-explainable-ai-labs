@@ -37,3 +37,7 @@ Each lab has a saved output file (`labN_output.txt`) to compare with. Outputs we
 | 12 | `lab12_evidence.py` | 22 | An evidence pack an auditor can check |
 
 `data.py` makes the shared loan data, `controls.csv` is the control list from Chapter 20, and `ex13_reason_check.py` is the Chapter 13 exercise.
+
+## Licence
+
+MIT. See `LICENSE`. Use and adapt the code freely; keep the copyright notice.
