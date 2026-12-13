@@ -38,6 +38,10 @@ Each lab has a saved output file (`labN_output.txt`) to compare with. Outputs we
 
 `data.py` makes the shared loan data, `controls.csv` is the control list from Chapter 20, and `ex13_reason_check.py` is the Chapter 13 exercise.
 
+## About the author
+
+Created by [Sanjeev Jaiswal](https://sanjeevjaiswal.com), an independent [AI security architect](https://sanjeevjaiswal.com/ai-security-architect/) and advisor for startups. Connect on [LinkedIn](https://www.linkedin.com/in/jassics/).
+
 ## Licence
 
 MIT. See `LICENSE`. Use and adapt the code freely; keep the copyright notice.
